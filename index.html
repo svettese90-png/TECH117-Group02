@@ -66,13 +66,19 @@
 
   <section id="introduction">
     <h2>Introduction</h2>
-    <p>This project uses an <strong>Arduino Uno</strong>, a <strong>stepper motor</strong>, an <strong>LCD screen</strong>, and a <strong>potentiometer</strong> to operate a pet feeder. It aligns with the WHO's Sustainability Development Goals in the area of Reducing Inequalities and Responsible Consumption and Production.</p>
-    <p>The goal of the project is to create a system that can dispense food at regular intervals using delay. A stepper motor will operate an augur that turns a certain number of timesat predetermined intervals. The size of the portions (i.e. the number of times the augur turns) is controlled by a potentiometer. If possible, a pressure sensor can be placed under the bowl to detect the weight of the food in the bowl.</p>
+    <p>This project uses an <strong>Arduino Uno</strong>, a <strong>stepper motor</strong>, an <strong>LCD screen</strong>, and a <strong>potentiometer</strong> to operate a pet feeder. The feeder would be tailored to automaticallydispense dry food (kibble) for either cats or dogs. It aligns with the WHO's Sustainability Development Goals in the area of Reducing Inequalities and Responsible Consumption and Production.</p>
+    <p>The goal of the project is to create a system that can dispense food at regular intervals using delay. A stepper motor will operate an augur that turns a certain number of times at predetermined intervals. The size of the portions (i.e. the number of times the augur turns) is controlled by a potentiometer. If possible, a pressure sensor can be placed under the bowl to detect the weight of the food in the bowl. Another potential component is an infrared sensor that detects when the amount of food in the container is below a certain threshold, alerting the owner via the LCD screen.</p>
     <p>This addresses inequality by easing the cognitive load for neurodivergent pet owners, and responsible consumption by ensuring the pet in question has a consistent food supply while minimizing waste.</p>
     <p>Potential roadblocks include the time taken to print the augur, the number of ports available on the Arduino, and the complexity of integrating all components. The augur was thankfully prointed in about a week, and the number of ports on the Arduino is sufficient (even allowing for more components if desired) when taking analog ports into account. The complexity of integrating all components can be mitigated by determining what is absolutely necessary, incorporating those components, and then adding components as desired, if possible.</p>
 
   </section>
 
+  <section id="market">
+    <h2>Possible Market</h2>
+    <p>According to a 2025 survey by the Canadian Animal Health Institute, as of 2024 there were an estimated 7.2 million dogs and 8.2 million cats in Canada. A Government of Canada report on pet food trends in Canada found that total sales of dry food for both cats and dogs is projected to increase drastically in the next five years: 16.6% for dry dog food (estimated CAGR 3.1%) and 20.5% for dry cat food (estimated CAGR 3.8%). However, the report does not specify what is driving this increase in sales. One possible factor that would be addressed by an automatic pet feeder is the overfeeding of pets, whether due to inappropriate portion sizes or a tendency to feed ad libitum instead of following a scheduled feeding routine. This has already shown promise when it comes to cats on a weight-loss program. According to a 2022 study in the Journal of Feline Medicine and Surgery, "use of an automatic feeder that provided separated, portioned meal feeding made the weight-loss program easier, reduced food-seeking behaviors and improved the overall success of the weight-loss plan."</p>
+    <p>According to a report by Mintel, automatic feeders are currently among the most widely adopted pet technologies. This is expected to increase as younger generations show greater willingness to spend more money on their pets and adopt more technologically advanced solutions. However, mainstream adoption of automated feeding is hindered by the high cost of the technology and overabundance of choices available to consumers. As an example, one manufacturer alone, PETLIBRO, offers five different feeders on their website with various extra features, ranging in price from $89.99 to $349.99. Furthermore, most automated feeders on the market are monitored and controlled using a smartphone app, introducing privacy and security concerns as well as increasing manufacturing costs and design complexity. Our pet feeder addresses all of these concerns by offering a single product with a simple design that focuses on the core functionality. Using fewer and simpler components keeps manufacturing costs to a minimum. Eschewing smartphone apps keeps design complexity to a minimum by avoiding Bluetooth components, avoids the R&D costs associated with app development, and completely eliminates the security and privacy concerns associated with smartphone apps.</p>
+    <p></p>
+  </section>
   <section id="circuit-diagram">
     <h2>Circuit Diagram</h2>
     <p>A stepper motor turns an augur at predetermined intervals to dispense food into a bowl. The LCD screen displays the portion size. A potentiometer can be used to adjust portion size by determining the number of rotations of the augur.</p>
@@ -122,7 +128,10 @@
       <thead>
         <tr>
           <th>Item</th>
-          <th>Qty</th>
+          <th>Qty in Set</th>
+          <th>Qty Needed</th>
+          <th>Description</th>
+          <th>Set Price</th>
           <th>Unit Price</th>
           <th>Subtotal</th>
           <th>Source</th>
@@ -130,46 +139,91 @@
       </thead>
       <tbody>
         <tr>
-          <td>Arduino Uno Rev3</td>
+          <td>Lonely Binary Uno R3</td>
+          <td>6</td>
           <td>1</td>
-          <td>$27.60</td>
-          <td>$27.60</td>
-          <td><a href="https://store-usa.arduino.cc/products/arduino-uno-rev3">Arduino Store</a></td>
+          <td>Set of 6 Lonely Binary Uno R3 (ATmega328P microcontroller, 5V operating voltage, 14 digital I/O pins, 6 analog inputs)</td>
+          <td>$84.74</td>
+          <td>$14.12</td>
+          <td>$84.74</td>
+          <td><a href="https://www.amazon.ca/6-Pack-UNO-R3-ATmega328P-Interface/dp/B0FVXBC5MH/ref=sr_1_7?sr=8-7">Amazon</a></td>
         </tr>
         <tr>
-          <td>Passive Buzzer</td>
+          <td>LCD</td>
+          <td>5</td>
           <td>1</td>
-          <td>$0.95</td>
-          <td>$0.95</td>
-          <td><a href="https://www.sparkfun.com/passive-buzzer-module.html">SparkFun</a></td>
+          <td>Blue Blacklight HD44780 1602 LCD Display DC 5V 16x2 Character</td>
+          <td>$18.00</td>
+          <td>$3.60</td>
+          <td>$18.00</td>
+          <td><a href="https://www.amazon.ca/5PCS-Blacklight-HD44780-Display-Character/dp/B0GCMW5Y44/ref=sr_1_36?sr=8-36">Amazon</a></td>
         </tr>
         <tr>
-          <td>220 Ω Resistors</td>
-          <td>3</td>
-          <td>$0.03</td>
-          <td>$0.09</td>
-          <td>Adafruit</td>
+          <td>Stepper Motor & Motor Driver Board</td>
+          <td>6</td>
+          <td>1</td>
+          <td>28BYJ-48 5V DC unipolar 4-phase stepper motor (5.625° step angle, 1/64 gear ratio) ^& ULN2003 stepper motor driver board (5V–12V DC, 4-phase LED indicators)</td>
+          <td>$19.99</td>
+          <td>$3.99</td>
+          <td>$19.99</td>
+          <td><a href="https://www.amazon.ca/SazkJere-ULN2003-Stepper-28BYJ-48-Compatible/dp/B0BVVMF8DS/ref=sr_1_3?sr=8-3">Amazon</a></td>
+        </tr>
+        <tr>
+          <td>Assorted Jumper Wire Set</td>
+          <td>240</td>
+          <td>TBD</td>
+          <td>10cm+20cm 240pcs Breadboard Jumper Wires Cable Kit Male to Female, Male to Male, Female to Female Compatible with Arduino Projects and Raspberry Pi</td>
+          <td>$15.99</td>
+          <td>$0.07</td>
+          <td>$15.99</td>
+          <td><a href="https://www.amazon.ca/Breadboard-Compatible-Arduino-Projects-Raspberry/dp/B0BTT48V7P/ref=sr_1_14?sr=8-14">Amazon</a></td>
+        </tr>
+        <tr>
+          <td>Potentiometer</td>
+          <td>5</td>
+          <td>1</td>
+          <td>5PCS Rotary Potentiometer B10K 10KΩ Ohm 3 Pin 3P 6mm Knurled Shaft Single Linear B Type DIY Kit 3PIN with Cap Knob for Arduino</td>
+          <td>$9.12</td>
+          <td>$1.82</td>
+          <td>$9.12</td>
+          <td><a href="https://www.amazon.ca/Rotary-Potentiometer-Knurled-Single-Arduino/dp/B0CTMSYGQN/ref=sr_1_3?sr=8-3">Amazon</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Push Button</td>
+          <td>100</td>
+          <td>1</td>
+          <td>DAOKI 100-Pack 6x6x5 mm Miniature Micro Momentary Tactile Tact Touch Push Button Switch Quality Switch SPST Miniature/Mini/Micro/Small PCB</td>
+          <td>$7.88</td>
+          <td>$0.08</td>
+          <td>$7.88</td>
+          <td><a href="https://www.amazon.ca/C-J-SHOP-Miniature-Momentary-Tactile/dp/B01CGMP9GY/ref=sr_1_5?sr=8-5">Amazon</a>
+          </td>
         </tr>
         <tr>
           <td>Breadboard</td>
+          <td>3</td>
           <td>1</td>
-          <td>$4.95</td>
-          <td>$4.95</td>
-          <td><a href="https://www.adafruit.com/product/64">Adafruit</a></td>
-        </tr>
-        <tr>
-          <td>Jumper Wires</td>
-          <td>1 set</td>
-          <td>$3.50</td>
-          <td>$3.50</td>
-          <td><a href="https://www.sparkfun.com/jumper-wires-standard-7-m-m-30-awg-30-pack.html">SparkFun</a>
+          <td>ELEGOO 3pcs Breadboard 830-Point Solderless Prototype PCB Board Kit</td>
+          <td>$12.99</td>
+          <td>$4.33</td>
+          <td>$12.99</td>
+          <td><a href="https://www.amazon.ca/Breadboard-Solderless-Prototype-Distribution-Connecting/dp/B01EV6LJ7G/ref=sr_1_6?crid=3QUIV5C3KVGAM&dib=eyJ2IjoiMSJ9.Pii7c_kGtzvSMxLRKFbxeRZrk_yZzjdZ_5ERZcIcO-oDKANEOt3-MzNVn3fRhxU8L7b_0dJxwErMv7RthUh7ycgXdft6MROB7Y7sVllOFasRzhUxeyWgvxLfvMQWDNgh5z64BZEu8TbgPy6LiCaSwKfuZ8klf_H7xhSBJjKuMDSwcWKcfPnP62yv4c804EFG719XMMyYbPBWGFdzoY_w8hPWGTsy08VYwubo167cEFKeBpOztC1M0v82ItDKRtLhmb7IC-TyAZV_x5a6TRU51Oq_inEOqArknVoMXDReyh4.H5U2kOvxO2Fh4WemasLO56PnBtT_sh1pR1QdNdl7q9c&dib_tag=se&keywords=bread%2Bboard&qid=1795533703&sprefix=bread%2Bboar%2Caps%2C150&sr=8-6&th=1">Amazon</a>
           </td>
         </tr>
+        <tr>
       </tbody>
       <tfoot>
+                <tr>          
+          <td colspan="5">Estimated Total (using only quantities needed)</td>
+          <td>$27.94 (not incl. jumper wires)</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
         <tr>
-          <td colspan="3">Estimated Total</td>
-          <td>$41.64</td>
+          <td colspan="5">Estimated Total (full sets)</td>
+          <td>—</td>
+          <td>$168.71</td>
           <td>—</td>
         </tr>
       </tfoot>
@@ -324,8 +378,46 @@ void loop() {
         https://projecthub.arduino.cc/abhilashpatel121/using-ir-sensor-tcrt-5000-with-arduino-60cc92
       </a>
     </li>
-
-
+     <li>
+      Canadian Animal Health Institute. (2025). 
+      <em>Canadian Pet Population Survey Highlights the Importance of Access to Veterinary Care.</em> 
+      Canadian Animal Health Institute. 
+      <a href="https://cahi-icsa.ca/canadian-pet-population-survey-highlights-the-importance-of-access-to-veterinary-care?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+        https://cahi-icsa.ca/canadian-pet-population-survey-highlights-the-importance-of-access-to-veterinary-care?utm_source=chatgpt.com
+      </a>
+    </li>
+     <li>
+      Agriculture and Agri-Food Canada. (2026). 
+      <em>Sector Trend Analysis – Pet food trends in Canada.</em> 
+      Government of Canada. 
+      <a href="https://agriculture.canada.ca/en/international-trade/reports-and-guides/sector-trend-analysis-pet-food-trends-canada-0?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+        https://agriculture.canada.ca/en/international-trade/reports-and-guides/sector-trend-analysis-pet-food-trends-canada-0?utm_source=chatgpt.com
+      </a>
+    </li>
+    <li>
+      American Animal Hospital Association. (2021). 
+      <em>Prevention of Obesity.</em> 
+      American Animal Hospital Association. 
+      <a href="https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/prevention-of-obesity/?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+        https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/prevention-of-obesity/?utm_source=chatgpt.com
+      </a>
+    </li>
+    <li>
+      Journal of Feline Medicine and Surgery. (2022). 
+      <em>Evaluation of a pet-separating automatic feeder and high-frequency meal feeding for weight loss in multi-cat households.</em> 
+      PubMed. 
+      <a href="https://pubmed.ncbi.nlm.nih.gov/35762268/" target="_blank" rel="noopener noreferrer">
+        https://pubmed.ncbi.nlm.nih.gov/35762268/
+      </a>
+    </li>
+    <li>
+      Mintel. (2026). 
+      <em>Canada Tech and Pets Market Report 2026.</em> 
+      Mintel. 
+      <a href="https://store.mintel.com/report/canada-tech-and-pets-market-report?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+        https://store.mintel.com/report/canada-tech-and-pets-market-report?utm_source=chatgpt.com
+      </a>
+    </li>
 </body>
 
 </html>
