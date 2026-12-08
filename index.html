@@ -53,8 +53,8 @@
 
   <section id="information">
     <h2>Project Information</h2>
-    <p><strong>Course:</strong> TECH 117 (Computer Engineering Technology, Fall 2025)</p>
-    <p><strong>Instructor:</strong> Ph.D. Ana Rodrigues</p>
+    <p><strong>Course:</strong> TECH 117 (Computer/Electronics Engineering Technology, Fall 2026)</p>
+    <p><strong>Instructor:</strong> Ana Rodrigues, Ph.D.</p>
     <p><strong>Team Members:</strong></p>
     <ul>
       <li>Shammah Anegbode</li>
@@ -66,19 +66,14 @@
 
   <section id="introduction">
     <h2>Introduction</h2>
-    <p>This project uses an <strong>Arduino Uno</strong>, a <strong>stepper motor</strong>, an <strong>LCD screen</strong>, and a <strong>potentiometer</strong> to operate a pet feeder. The feeder would be tailored to automaticallydispense dry food (kibble) for either cats or dogs. It aligns with the WHO's Sustainability Development Goals in the area of Reducing Inequalities and Responsible Consumption and Production.</p>
-    <p>The goal of the project is to create a system that can dispense food at regular intervals using delay. A stepper motor will operate an augur that turns a certain number of times at predetermined intervals. The size of the portions (i.e. the number of times the augur turns) is controlled by a potentiometer. If possible, a pressure sensor can be placed under the bowl to detect the weight of the food in the bowl. Another potential component is an infrared sensor that detects when the amount of food in the container is below a certain threshold, alerting the owner via the LCD screen.</p>
-    <p>This addresses inequality by easing the cognitive load for neurodivergent pet owners, and responsible consumption by ensuring the pet in question has a consistent food supply while minimizing waste.</p>
-    <p>Potential roadblocks include the time taken to print the augur, the number of ports available on the Arduino, and the complexity of integrating all components. The augur was thankfully prointed in about a week, and the number of ports on the Arduino is sufficient (even allowing for more components if desired) when taking analog ports into account. The complexity of integrating all components can be mitigated by determining what is absolutely necessary, incorporating those components, and then adding components as desired, if possible.</p>
-
-  </section>
-
-  <section id="market">
-    <h2>Possible Market</h2>
+    <p>This project uses an <strong>Arduino Uno</strong>, a <strong>stepper motor</strong>, an <strong>LCD screen</strong>, a <strong>push button</strong>, and a <strong>potentiometer</strong> to operate a pet feeder. The feeder would be tailored to automatically dispense dry food (kibble) for either cats or dogs.</p>
     <p>According to a 2025 survey by the Canadian Animal Health Institute, as of 2024 there were an estimated 7.2 million dogs and 8.2 million cats in Canada. A Government of Canada report on pet food trends in Canada found that total sales of dry food for both cats and dogs is projected to increase drastically in the next five years: 16.6% for dry dog food (estimated CAGR 3.1%) and 20.5% for dry cat food (estimated CAGR 3.8%). However, the report does not specify what is driving this increase in sales. One possible factor that would be addressed by an automatic pet feeder is the overfeeding of pets, whether due to inappropriate portion sizes or a tendency to feed ad libitum instead of following a scheduled feeding routine. This has already shown promise when it comes to cats on a weight-loss program. According to a 2022 study in the Journal of Feline Medicine and Surgery, "use of an automatic feeder that provided separated, portioned meal feeding made the weight-loss program easier, reduced food-seeking behaviors and improved the overall success of the weight-loss plan."</p>
-    <p>According to a report by Mintel, automatic feeders are currently among the most widely adopted pet technologies. This is expected to increase as younger generations show greater willingness to spend more money on their pets and adopt more technologically advanced solutions. However, mainstream adoption of automated feeding is hindered by the high cost of the technology and overabundance of choices available to consumers. As an example, one manufacturer alone, PETLIBRO, offers five different feeders on their website with various extra features, ranging in price from $89.99 to $349.99. Furthermore, most automated feeders on the market are monitored and controlled using a smartphone app, introducing privacy and security concerns as well as increasing manufacturing costs and design complexity. Our pet feeder addresses all of these concerns by offering a single product with a simple design that focuses on the core functionality. Using fewer and simpler components keeps manufacturing costs to a minimum. Eschewing smartphone apps keeps design complexity to a minimum by avoiding Bluetooth components, avoids the R&D costs associated with app development, and completely eliminates the security and privacy concerns associated with smartphone apps.</p>
-    <p></p>
+    <p>According to a report by Mintel, automatic feeders are currently among the most widely adopted pet technologies. This is expected to increase as younger generations show greater willingness to spend more money on their pets and adopt more technologically advanced solutions. However, mainstream adoption of automated feeding is hindered by the high cost of the technology and overabundance of choices available to consumers. As an example, one manufacturer alone, PETLIBRO, offers five different feeders on their website with various extra features, ranging in price from $89.99 to $349.99. Furthermore, most automated feeders on the market are monitored and controlled using a smartphone app, introducing privacy and security concerns as well as increasing manufacturing costs and design complexity. Our pet feeder addresses all of these concerns by offering a single product with a simple design that focuses on the core functionality. Using fewer and simpler components keeps manufacturing costs to a minimum, while eschewing smartphone apps keeps design complexity to a minimum by avoiding Bluetooth components, avoids the R&D costs associated with app development, and completely eliminates the security and privacy concerns associated with smartphone apps.</p>
+    <p>Our project aligns with the WHO's Sustainability Development Goals in the area of Reducing Inequalities and Responsible Consumption and Production. This addresses inequality by easing the cognitive load for neurodivergent pet owners, and responsible consumption by ensuring the pet in question has a consistent food supply while minimizing waste.</p>
+    <p>The goal of the project is to create a system that can dispense food at regular intervals using delay. A stepper motor will operate an augur that turns a certain number of times at predetermined intervals. The size of the portions (i.e. the number of times the augur turns) is controlled by a potentiometer. A push button can be used to manually trigger the dispensing of food. If possible, a pressure sensor can be placed under the bowl to detect the weight of the food in the bowl. Another potential component is an infrared sensor that detects when the amount of food in the container is below a certain threshold, alerting the owner via the LCD screen.</p>
+    <p>Potential roadblocks include the time taken to print the augur, the number of ports available on the Arduino, and the complexity of integrating all components. The augur was thankfully printed in about a week, and the number of ports on the Arduino is sufficient (even allowing for more components if desired) when taking analog ports into account. The complexity of integrating all components can be mitigated by determining what is absolutely necessary, incorporating those components, and then adding components as desired, if possible.</p>
   </section>
+
   <section id="circuit-diagram">
     <h2>Circuit Diagram</h2>
     <p>A stepper motor turns an augur at predetermined intervals to dispense food into a bowl. The LCD screen displays the portion size. A potentiometer can be used to adjust portion size by determining the number of rotations of the augur.</p>
@@ -88,7 +83,7 @@
   <section id="environment">
     <h2>Environmental Impact Assessment</h2>
     <ul>
-      <li><strong>Materials:</strong> The Arduino Uno is RoHS and WEEE compliant, limiting hazardous substances. The augur is 3D printed using PLA, a biodegradable material. The can used for food storage is a recyclable plastic Folger's coffee can. The bowl will be made from a sustainable material such as ceramic or stainless steel.</li>
+      <li><strong>Materials:</strong> The Arduino Uno is RoHS and WEEE compliant, limiting hazardous substances. The augur is 3D printed using PLA, a biodegradable material. The cardboard used for the container is fully recyclable. The bowl will be made from a sustainable material such as ceramic or stainless steel.</li>
       <li><strong>Energy Efficiency:</strong> The circuit draws minimal power (~50 mA at 5V), ideal for USB or
         solar power.</li>
       <li><strong>Reusability:</strong> All components are modular and reusable, reducing electronic waste.</li>
@@ -232,13 +227,13 @@
 
   <section id="prototype">
     <h2>Prototype</h2>
-    <p>The following image shows the assembled prototype on a breadboard.</p>
+    <p>The following image shows the assembled prototype. The bowl portion is AI-generated, but everything else in the photo is physically built.</p>
     <img  id="prototypeImage" src="prototype.jpg" alt="Collision warning system prototype">
   </section>
 
   <section id="code">
     <h2>Arduino Code</h2>
-    <p>The following Arduino code controls the system, lighting LEDs and activating the buzzer based on distance readings from the HC-SR04 sensor.</p>
+    <p>The following Arduino code controls the system, push button, number of turns on the stepper motor, infrared sensor, and LCD display.</p>
 <div class="code-container" style="position: relative;">
       <button class="copy-btn" onclick="copyCode()" 
               style="position:absolute; top:8px; right:8px; z-index:10;">
@@ -248,78 +243,144 @@
       <pre class="line-numbers">
  
   <code id="arduinoCode" class="language-cpp">
-// Collision Warning System with Distance Sensor (HC-SR04)
-// Author: Ana Rodrigues
-// Oct 2, 2025
-// Object is farther than 50cm: Green LED lights up
-// Object is closer than 50 cm, but more than 10cm away: Yellow LED lights, buzzer plays 300Hz tone
-// Object is closer than 10cm: Red LED lights up, buzzer plays 500Hz tone
+#include <LiquidCrystal.h>
+#include <Stepper.h>
 
-//LED pins
-const int greenLED = 2;
-const int yellowLED = 3;
-const int redLED = 4;
+// 1. LCD Pin Configuration (RS, E, D4, D5, D6, D7)
+LiquidCrystal lcd(12, 11, 10, 9, 8, 7);
 
-// Ultrasonic sensor pins
-const int trigPin = 9;
-const int echoPin = 10;
+// 2. ULN2003 Stepper Driver Pins (IN1 -> D6, IN2 -> D5, IN3 -> D4, IN4 -> D3)
+const int motorIn1 = 6;
+const int motorIn2 = 5;
+const int motorIn3 = 4;
+const int motorIn4 = 3;
 
-// Passive buzzer pin
-const int buzzer = 11;
+const int stepsPerRevolution = 2048; // 28BYJ-48 full-step mode
+// Note: Middle two pins (IN2 and IN3) are swapped in the constructor for proper coil firing
+Stepper myStepper(stepsPerRevolution, motorIn1, motorIn3, motorIn2, motorIn4);
+
+const int sensor = A1;
+int weight = 0;
+
+// 3. Inputs
+const int potPin = A0;       // Portion size potentiometer (RPOT2)
+const int buttonPin = 13;    // Push button S1 (Manual Feed)
+
+// 4. Feeding Schedule Settings (14400 sec = 4 hours; currently 10s for testing)
+const unsigned long FEED_INTERVAL_SEC = 10; 
+unsigned long previousMillis = 0;
+unsigned long remainingSeconds = FEED_INTERVAL_SEC;
+
+int portionGrams = 0;
 
 void setup() {
-  pinMode(greenLED, OUTPUT);
-  pinMode(yellowLED, OUTPUT);
-  pinMode(redLED, OUTPUT);
-  pinMode(trigPin, OUTPUT);
-  pinMode(echoPin, INPUT);
+  pinMode(buttonPin, INPUT);
+  pinMode(sensor, INPUT);
   Serial.begin(9600);
+
+  // Set stepper speed in RPM (keep between 5 and 15 RPM for 28BYJ-48)
+  myStepper.setSpeed(12);
+
+  lcd.begin(16, 2);
+  lcd.print("Pet Feeder Ready");
+  delay(1500);
+  lcd.clear();
 }
 
 void loop() {
-  // Measure distance
-  digitalWrite(trigPin, LOW);
-  delayMicroseconds(2);
-  digitalWrite(trigPin, HIGH);
-  delayMicroseconds(10);
-  digitalWrite(trigPin, LOW);
-
-  long duration = pulseIn(echoPin, HIGH);
-  long distance = duration * 0.034 / 2;
-
-  Serial.print("Distance: ");
-  Serial.print(distance);
-  Serial.println(" cm");
+  // --- 1. Read Potentiometer (RPOT2) & Map Portion Size ---
+  int potValue = analogRead(potPin);
+  portionGrams = map(potValue, 0, 1023, 10, 200);
   
-  //Error in measurement:
-  if (distance <= 0)
-    return;
+  // --- 2. Check Manual Feed Push Button ---
+  // if (digitalRead(buttonPin) == HIGH) {
+  //   delay(50); // Debounce delay
+  //   if (digitalRead(buttonPin) == HIGH) {
+  //     Serial.println("Button S1 PRESSED - Manual Feed Triggered");
+  //     dispenseFood(portionGrams, "Manual Feed!");
+  //     
+  //     while (digitalRead(buttonPin) == HIGH); // Wait for button release
+  //     Serial.println("Button S1 RELEASED");
+  //   }
+  // }
 
-  //Too close:
-  if (distance <= 10) {
-    digitalWrite(greenLED, LOW);
-    digitalWrite(yellowLED, LOW);
-    digitalWrite(redLED, HIGH);
-    tone(buzzer, 500); // Play 500Hz tone
-    return;
+  // --- 3. Countdown Timer Logic ---
+  unsigned long currentMillis = millis();
+  if (currentMillis - previousMillis >= 1000) {
+    previousMillis = currentMillis;
+    
+    if (remainingSeconds > 0) {
+      remainingSeconds--;
+    } else {
+      dispenseFood(portionGrams, "Scheduled Feed!");
+      remainingSeconds = FEED_INTERVAL_SEC;
+    }
   }
 
-  //Midrange:
-  if (distance <= 30) {
-    digitalWrite(greenLED, LOW);
-    digitalWrite(yellowLED, HIGH);
-    digitalWrite(redLED, LOW);
-    tone(buzzer, 300); // Play 300Hz tone
-    return;
-  }
+  // --- 4. Update 16x2 LCD Display ---
+  updateDisplay(portionGrams, remainingSeconds);
+}
 
-  //Normal status:
-  digitalWrite(greenLED, HIGH);
-  digitalWrite(yellowLED, LOW);
-  digitalWrite(redLED, LOW);
-  noTone(buzzer); // stop buzzer
+void dispenseFood(int grams, String reason) {
+  lcd.clear();
+  lcd.setCursor(0, 0);
+  lcd.print(reason);
+  lcd.setCursor(0, 1);
+  lcd.print("Dispensing ");
+  lcd.print(grams);
+  lcd.print("g"); 
 
-  delay(100);
+  // Calculate steps based on portion size (adjust '10' to calibrate grams-to-steps)
+  // Example: 10 steps per gram -> 200g = 2000 steps (~1 full rotation)
+  int stepsToMove = grams * 10; 
+  
+  // Rotate stepper forward (change to -stepsToMove if auger/dispenser spins backward)
+  myStepper.step(stepsToMove);
+
+  // De-energize coils after dispensing so the motor doesn't stay hot while idle
+  releaseStepper();
+
+  delay(500);
+  lcd.clear();
+}
+
+void releaseStepper() {
+  digitalWrite(motorIn1, LOW);
+  digitalWrite(motorIn2, LOW);
+  digitalWrite(motorIn3, LOW);
+  digitalWrite(motorIn4, LOW);
+}
+
+void updateDisplay(int grams, unsigned long totalSec) {
+  int hours = totalSec / 3600;
+  int minutes = (totalSec % 3600) / 60;
+  int seconds = totalSec % 60;
+
+  lcd.setCursor(0, 0);
+  lcd.print("Portion: ");
+  lcd.print(grams);
+  lcd.print("g ");
+ 
+  // weight = analogRead(sensor);
+  // Serial.println(weight);
+  // lcd.print("weight:- ");
+  // lcd.print(weight);
+  // lcd.print("g ");
+  
+  lcd.setCursor(0, 1);
+  lcd.print("Next: ");
+  if (hours < 10) lcd.print("0");
+  lcd.print(hours);
+  lcd.print(":");
+  if (minutes < 10) lcd.print("0");
+  lcd.print(minutes);
+  lcd.print(":");
+  if (seconds < 10) lcd.print("0");
+  lcd.print(seconds);
+  Serial.println(seconds);
+  
+  lcd.scrollDisplayLeft();
+  delay(200);
 }
     </code>
   </pre>
@@ -338,47 +399,17 @@ void loop() {
 
   <section id="conclusion">
     <h2>Conclusion</h2>
-    <p>The system effectively alerts users to the level of food present in the bird feeder.</p>
+    <p>One thing we learned in the making of this project is the importance of not being overambitious when faced with a deadline. At the outset, we had a lot of ideas and features we wanted to implement, but we quickly realized two things: first, that what we hoped to implement might require more than one Arduino board; and second, that we needed to prioritize and focus on the core functionality if we were to complete the project in a reasonable timeframe. Therefore, we decided to limit functionality to what was required (one motor and one sensor) and one extra element (the LCD display), reasoning that we could add more features only if there was time.</p>
+    <p>One additional challenge we faced concerned the food container. We had initially planned to use a Folgers or Maxwell House coffee can, but we found late in the process that the shape and materials (particularly the metal parts) of the can did not provide enough flexibility in terms of component placement. We ended up constructing a custom cardboard container at the last minute for this purpose. For future projects, constructing a cardboard container should be the first step before using something more robust like a coffee can.</p>
+    <p>Future expansions for this project could include those mentioned above, i.e. a weight sensor at the bottom of the bowl to determine whether the bowl is full, and an infrared sensor in the bottom of the container that alerts the user when the food level is low. These additions alone could conceivably be done without the use of an extra Arduino board.</p>
+    <p>However, any further electronic additions would necessitate an additional board due to the number of connections required. That said, it would still be possible to do this without using a cell phone app like most automatic feeders currently on the market, which would allow our product to retain a cost advantage. Such additions could include extra infrared sensors to measure when the bowl or container is full, and/or to detect the presence of the pet. Jam detection technology for the augur could also be implemented.</p>
   </section>
 
  <section id="references">
   <h2>References</h2>
 
   <ul>
-    <li>
-      Makershop.de. (n.d.). 
-      <em>Datasheet I2C 1602 Serial LCD Module.</em> 
-      Makershop.de. 
-      <a href="https://www.makershop.de/download/I2C-LCD-interface.pdf" target="_blank" rel="noopener noreferrer">
-        https://www.makershop.de/download/I2C-LCD-interface.pdf
-      </a>
-    </li>
-
-    <li>
-      Humber Polytechnic Library (2025). 
-      <em>Pet Feeder.</em> 
-      Humber Polytechnic Library. 
-      <a href="https://humber.primo.exlibrisgroup.com/nde/fulldisplay?vid=01OCLS_HUMB:REPOSITORY_NDE&lang=en&collectionId=8152966210007314&docid=alma991001631587007314&adaptor=Local%20Search%20Engine&context=L&isFrbr=false&isHighlightedRecord=false&state=#nde.brief.results.tabs.digitalVersions" target="_blank" rel="noopener noreferrer">
-        https://humber.primo.exlibrisgroup.com/nde/fulldisplay?vid=01OCLS_HUMB:REPOSITORY_NDE&lang=en&collectionId=8152966210007314&docid=alma991001631587007314&adaptor=Local%20Search%20Engine&context=L&isFrbr=false&isHighlightedRecord=false&state=#nde.brief.results.tabs.digitalVersions
-      </a>
-    </li>
-    <li>
-      Arduino Project Hub. (n.d.). 
-      <em>Servo Motor Basics with Arduino.</em> 
-      Arduino Project Hub. 
-      <a href="https://docs.arduino.cc/learn/electronics/servo-motors/" target="_blank" rel="noopener noreferrer">
-        https://docs.arduino.cc/learn/electronics/servo-motors/
-      </a>
-    </li>
-     <li>
-      Arduino Project Hub. (n.d.). 
-      <em>Using IR Sensor (TCRT 5000) With Arduino.</em> 
-      Arduino Project Hub. 
-      <a href="https://projecthub.arduino.cc/abhilashpatel121/using-ir-sensor-tcrt-5000-with-arduino-60cc92" target="_blank" rel="noopener noreferrer">
-        https://projecthub.arduino.cc/abhilashpatel121/using-ir-sensor-tcrt-5000-with-arduino-60cc92
-      </a>
-    </li>
-     <li>
+      <li>
       Canadian Animal Health Institute. (2025). 
       <em>Canadian Pet Population Survey Highlights the Importance of Access to Veterinary Care.</em> 
       Canadian Animal Health Institute. 
@@ -418,6 +449,47 @@ void loop() {
         https://store.mintel.com/report/canada-tech-and-pets-market-report?utm_source=chatgpt.com
       </a>
     </li>
+    <li>
+      Makershop.de. (n.d.). 
+      <em>Datasheet I2C 1602 Serial LCD Module.</em> 
+      Makershop.de. 
+      <a href="https://www.makershop.de/download/I2C-LCD-interface.pdf" target="_blank" rel="noopener noreferrer">
+        https://www.makershop.de/download/I2C-LCD-interface.pdf
+      </a>
+    </li>
+    <li>
+      Humber Polytechnic Library (2025). 
+      <em>Pet Feeder.</em> 
+      Humber Polytechnic Library. 
+      <a href="https://humber.primo.exlibrisgroup.com/nde/fulldisplay?vid=01OCLS_HUMB:REPOSITORY_NDE&lang=en&collectionId=8152966210007314&docid=alma991001631587007314&adaptor=Local%20Search%20Engine&context=L&isFrbr=false&isHighlightedRecord=false&state=#nde.brief.results.tabs.digitalVersions" target="_blank" rel="noopener noreferrer">
+        https://humber.primo.exlibrisgroup.com/nde/fulldisplay?vid=01OCLS_HUMB:REPOSITORY_NDE&lang=en&collectionId=8152966210007314&docid=alma991001631587007314&adaptor=Local%20Search%20Engine&context=L&isFrbr=false&isHighlightedRecord=false&state=#nde.brief.results.tabs.digitalVersions
+      </a>
+    </li>
+    <li>
+      Digikey. (2026). 
+      <em>Controlling a 28BYJ-48 Stepper Motor Using ULN2003 and Arduino.</em> 
+      Digikey. 
+      <a href="https://www.digikey.ca/en/maker/projects/controlling-a-28byj-48-stepper-motor-using-uln2003-and-arduino/e984ad1419ec4f74927f8d6d9c04aef8" target="_blank" rel="noopener noreferrer">
+        https://www.digikey.ca/en/maker/projects/controlling-a-28byj-48-stepper-motor-using-uln2003-and-arduino/e984ad1419ec4f74927f8d6d9c04aef8
+      </a>
+    </li>
+     <li>
+      Arduino Project Hub. (n.d.). 
+      <em>Using IR Sensor (TCRT 5000) With Arduino.</em> 
+      Arduino Project Hub. 
+      <a href="https://projecthub.arduino.cc/abhilashpatel121/using-ir-sensor-tcrt-5000-with-arduino-60cc92" target="_blank" rel="noopener noreferrer">
+        https://projecthub.arduino.cc/abhilashpatel121/using-ir-sensor-tcrt-5000-with-arduino-60cc92
+      </a>
+    </li>
+    <li>
+      ArduinoDocs. (n.d.). 
+      <em>How to Wire and Program a Button.</em> 
+      ArduinoDocs. 
+      <a href="https://docs.arduino.cc/built-in-examples/digital/Button/" target="_blank" rel="noopener noreferrer">
+        https://docs.arduino.cc/built-in-examples/digital/Button/
+      </a>
+    </li>
+
 </body>
 
 </html>
