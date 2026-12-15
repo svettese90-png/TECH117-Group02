@@ -279,7 +279,7 @@ void setup() {
   Serial.begin(9600);
 
   // Set stepper speed in RPM (keep between 5 and 15 RPM for 28BYJ-48)
-  myStepper.setSpeed(12);
+  myStepper.setSpeed(15);
 
   lcd.begin(16, 2);
   lcd.print("Pet Feeder Ready");
@@ -290,19 +290,19 @@ void setup() {
 void loop() {
   // --- 1. Read Potentiometer (RPOT2) & Map Portion Size ---
   int potValue = analogRead(potPin);
-  portionGrams = map(potValue, 0, 1023, 10, 200);
+  portionGrams = map(potValue, 0, 1023,200, 600);
   
   // --- 2. Check Manual Feed Push Button ---
-  // if (digitalRead(buttonPin) == HIGH) {
-  //   delay(50); // Debounce delay
-  //   if (digitalRead(buttonPin) == HIGH) {
-  //     Serial.println("Button S1 PRESSED - Manual Feed Triggered");
-  //     dispenseFood(portionGrams, "Manual Feed!");
-  //     
-  //     while (digitalRead(buttonPin) == HIGH); // Wait for button release
-  //     Serial.println("Button S1 RELEASED");
-  //   }
-  // }
+   if (digitalRead(buttonPin) == HIGH) {
+     delay(50); // Debounce delay
+     if (digitalRead(buttonPin) == HIGH) {
+       Serial.println("Button S1 PRESSED - Manual Feed Triggered");
+       dispenseFood(portionGrams, "Manual Feed!");
+     
+      while (digitalRead(buttonPin) == HIGH); // Wait for button release
+      Serial.println("Button S1 RELEASED");
+     }
+  }
 
   // --- 3. Countdown Timer Logic ---
   unsigned long currentMillis = millis();
@@ -332,7 +332,7 @@ void dispenseFood(int grams, String reason) {
 
   // Calculate steps based on portion size (adjust '10' to calibrate grams-to-steps)
   // Example: 10 steps per gram -> 200g = 2000 steps (~1 full rotation)
-  int stepsToMove = grams * 10; 
+  int stepsToMove = grams * 15; 
   
   // Rotate stepper forward (change to -stepsToMove if auger/dispenser spins backward)
   myStepper.step(stepsToMove);
